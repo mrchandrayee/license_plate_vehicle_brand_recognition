@@ -1,0 +1,18 @@
+{
+  "vehicle_model_path": null,
+  "plate_model_path": null,
+  "brand_model_path": null,
+  "vehicle_conf": 0.4,
+  "plate_conf": 0.35,
+  "brand_conf": 0.35,
+  "imgsz": 640,
+  "target_classes": [
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "show_window": true,
+  "save_output": true,
+  "output_path": "output/annotated.mp4"
+}
